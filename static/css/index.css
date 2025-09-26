@@ -113,6 +113,7 @@ main {
 .bio-intro h1 {
     font-size: 2.5rem;
     font-weight: 800;
+    font-style: italic;
 }
 
 /* Highlighted span inside h1 */
@@ -133,6 +134,7 @@ main {
     margin: 1rem 0 1rem 0;
     color: #990000;
     font-weight: bold;
+    font-style: italic;
 }
 
 /* Short bio paragraph */
@@ -205,4 +207,38 @@ main {
 .portfolio button:hover {
     cursor: pointer;
     background-color: #252525;
+}
+
+/* Mobile adjustments */
+@media (max-width: 900px) {
+    main {
+        flex-direction: column; 
+        padding: 1rem;
+    }
+
+    .left-main-section img {
+        width: 180px;       
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 1rem auto; 
+    }
+
+    .right-main-section {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .portfolio button {
+        width: 60%;
+        margin: 1rem auto;
+    }
+
+    .bio-info {
+        text-align: center;
+    }
+
+    .shared-links {
+        justify-content: center;
+    }
 }
