@@ -1,3 +1,4 @@
+/* default styles for all elements */
 *{
     margin: 0;
     padding: 0;
@@ -8,10 +9,12 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Base font size */
 html{
     font-size: 100%;
 }
 
+/* Body styling with dark gradient background */
 body {
     width: 100%;
     height: 100vh;
@@ -30,6 +33,7 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Header bar */
 header {
     height: 8%;
     align-items: center;
@@ -39,6 +43,7 @@ header {
     font-style: italic;
 }
 
+/* Animation for red color change in header */
 @keyframes rainbow {
     0% {
         color: #ff4343;
@@ -46,23 +51,25 @@ header {
     50% {
         color: #ff0000;
     }
-
     100% {
         color: #990000;
     }
 }
 
+/* Header text with rainbow animation */
 header h2 {
     animation: rainbow 5s infinite;
     margin-left: 5%;
 }
 
+/* Main content layout */
 main {
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
+/* Left section of main content */
 .left-main-section {
     display: flex;
     flex: 1;
@@ -70,11 +77,12 @@ main {
     justify-content: center;
 }
 
+/* Profile image */
 .left-main-section img {
     position: relative;
     width: 30vw;
     height: 90vh;
-    border-radius: 50%;
+    border-radius: 50%; /* Circle effect */
     box-shadow: 0 0 25px solid #ff5e00;
     cursor: pointer;
     transition: 0.2s linear;
@@ -82,10 +90,12 @@ main {
     opacity: 70%;
 }
 
+/* Image hover effect */
 .left-main-section img:hover {
     opacity: 50%;
 }
 
+/* Right section of main content */
 .right-main-section {
     display: flex;
     flex: 1;
@@ -94,61 +104,64 @@ main {
     gap: 2rem;
 }
 
+/* Bio introduction section */
 .bio-intro {
     gap: 1rem;
 }
 
+/* h1 introduction */
 .bio-intro h1 {
     font-size: 2.5rem;
     font-weight: 800;
 }
 
+/* Highlighted span inside h1 */
 .bio-intro h1 span {
     color: #990000;
     transition: color 0.5s ease;
 }
 
+/* h1 Span hover effect */
 .bio-intro h1 span:hover {
     color: #252525;
     cursor: pointer;
 }
 
+/* Subheading */
 .bio-intro h3 {
     font-size: 1.8rem;
     margin: 1rem 0 1rem 0;
-    
+    color: #990000;
+    font-weight: bold;
 }
 
-.typing {
-      color: #990000;
-      font-weight: bold;
-      border-right: 2px solid #252525;
-      white-space: nowrap;
-      overflow: hidden;
-    }
-
+/* Short bio paragraph */
 .bio-intro p {
     font-size: 1.2rem;
     font-style: italic;
 }
 
+/* Info block (like email, age, etc.) */
 .bio-info {
     font-size: 1.2rem;
     color: #990000;
     font-style: italic;
 }
 
+/* Highlighted text inside bio info */
 .bio-info span {
     color: #fff;
     font-weight: 700;
 }
 
+/* Links container */
 .bio-links {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
+/* Individual link containers */
 .bio-links div {
     flex: 1;
     height: 5vh;
@@ -156,11 +169,13 @@ main {
     align-items: center;
 }
 
+/* Shared links div */
 .shared-links {
     display: flex;
     gap: 0.5rem;
 }
 
+/* Social media links div */
 .shared-links a{
     text-decoration: none;
     color: #990000;
@@ -169,10 +184,12 @@ main {
     transition: color 0.3s ease;
 }
 
+/* hover effect */
 .shared-links a:hover {
     color: #252525;
 }
 
+/* Portfolio button styling */
 .portfolio button {
     height: inherit;
     width: 10vw;
@@ -184,6 +201,7 @@ main {
     transition: background-color 0.3s ease;
 }
 
+/* Portfolio button hover effect */
 .portfolio button:hover {
     cursor: pointer;
     background-color: #252525;
